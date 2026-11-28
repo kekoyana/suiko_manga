@@ -21,8 +21,11 @@ concurrency:
 
 jobs:
   deploy:
-    if: vars.CLOUDFLARE_ACCOUNT_ID != ''
+    if: github.ref == 'refs/heads/main' && vars.CLOUDFLARE_ACCOUNT_ID != ''
     runs-on: ubuntu-latest
+    environment:
+      name: cloudflare-production
+      url: https://suiko-manga.kekoyana.workers.dev/
     env:
       CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
     steps:

@@ -12,7 +12,7 @@
 
 リーダーと目録を Workers Static Assets で公開し、`public/assets/` の画像を R2 の `suiko-manga-images` に保管します。R2 バケットは非公開で、Worker が既存の `/assets/…` URL で画像を配信します。
 
-GitHub Actions の自動デプロイには、リポジトリの Actions 変数に `CLOUDFLARE_ACCOUNT_ID`、Actions シークレットに `CLOUDFLARE_API_TOKEN`、`R2_ACCESS_KEY_ID`、`R2_SECRET_ACCESS_KEY` を登録します。Workers のトークンには対象アカウントの Workers Scripts 編集権限、R2 のキーには画像用バケットのオブジェクト読み書き権限が必要です。
+GitHub Actions の自動デプロイには、リポジトリの Actions 変数に `CLOUDFLARE_ACCOUNT_ID`、`main` ブランチ限定の GitHub Environment `cloudflare-production` のシークレットに `CLOUDFLARE_API_TOKEN`、`R2_ACCESS_KEY_ID`、`R2_SECRET_ACCESS_KEY` を登録します。Workers のトークンには対象アカウントの Workers Scripts 編集権限、R2 のキーには画像用バケットのオブジェクト読み書き権限が必要です。
 
 手元から公開する場合は、上記の Cloudflare 認証情報を環境変数に設定し、R2 キーは `AWS_ACCESS_KEY_ID` と `AWS_SECRET_ACCESS_KEY` として渡します。rclone をインストールしてから次の順で実行します。
 
