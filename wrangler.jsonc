@@ -1,0 +1,20 @@
+{
+  "name": "suiko-manga",
+  "main": "cloudflare/worker.mjs",
+  "compatibility_date": "2026-11-28",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page",
+    "run_worker_first": [
+      "/assets/*"
+    ]
+  },
+  "r2_buckets": [
+    {
+      "binding": "MANGA_IMAGES",
+      "bucket_name": "suiko-manga-images"
+    }
+  ]
+}

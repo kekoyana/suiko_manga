@@ -3,8 +3,10 @@
 // GA4 account: kekoyana / property: 558225327.
 // Preview servers and other projects must not contribute production traffic.
 (() => {
-  if (location.hostname !== 'kekoyana.github.io' ||
-      !(location.pathname === '/suiko_manga' || location.pathname.startsWith('/suiko_manga/'))) return;
+  const githubProduction = location.hostname === 'kekoyana.github.io' &&
+    (location.pathname === '/suiko_manga' || location.pathname.startsWith('/suiko_manga/'));
+  const cloudflareProduction = location.hostname === 'suiko-manga.kekoyana.workers.dev';
+  if (!githubProduction && !cloudflareProduction) return;
 
   const measurementId = 'G-7E7653QC6V';
   let previousLocation = document.referrer || '';
