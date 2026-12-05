@@ -2,7 +2,11 @@
 
 // All published paths work at / and at a GitHub Pages project prefix.
 const siteBase = new URL('.', document.currentScript.src);
-const siteUrl = path => new URL(path.replace(/^\/+/, ''), siteBase).href;
+const imageBase = new URL(document.currentScript.dataset?.imageBase || './', siteBase);
+const siteUrl = path => {
+  const relative = path.replace(/^\/+/, '');
+  return new URL(relative, relative.startsWith('assets/') ? imageBase : siteBase).href;
+};
 const $ = id => document.getElementById(id);
 const esc = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const KEY = 'water-margin-reading-v1';

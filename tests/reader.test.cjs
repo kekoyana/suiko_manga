@@ -12,10 +12,13 @@ const catalog = JSON.parse(fs.readFileSync(path.join(publicDir, 'data/catalog.js
 
 for (const prefix of ['/', '/suiko_manga/', '/renamed-project/']) {
   test(`reader at ${prefix}`, async t => {
+    const imagePrefix = prefix === '/renamed-project/' ? '/image-host/' : prefix;
     const server = http.createServer((req, res) => {
       const pathname = new URL(req.url, 'http://localhost').pathname;
-      if (!pathname.startsWith(prefix)) { res.writeHead(404).end(); return; }
-      const filename = path.join(publicDir, pathname.slice(prefix.length));
+      const isReaderFile = pathname.startsWith(prefix) && !pathname.startsWith(prefix + 'assets/');
+      const isMangaImage = pathname.startsWith(imagePrefix + 'assets/');
+      if (!isReaderFile && !isMangaImage) { res.writeHead(404).end(); return; }
+      const filename = path.join(publicDir, pathname.slice(isMangaImage ? imagePrefix.length : prefix.length));
       if (!filename.startsWith(publicDir + path.sep) || !fs.existsSync(filename) || !fs.statSync(filename).isFile()) {
         res.writeHead(404).end(); return;
       }
@@ -24,6 +27,7 @@ for (const prefix of ['/', '/suiko_manga/', '/renamed-project/']) {
     await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
     t.after(() => new Promise(resolve => server.close(resolve)));
     const base = `http://127.0.0.1:${server.address().port}${prefix}`;
+    const imageBase = new URL(imagePrefix, base).href;
     const elements = new Map();
     const bodyClasses = new Set();
     const classList = {
@@ -52,7 +56,8 @@ for (const prefix of ['/', '/suiko_manga/', '/renamed-project/']) {
     const context = vm.createContext({
       URL, URLSearchParams, location, history, Image: class {},
       performance: {now: () => clock},
-      document: {body: {classList}, currentScript: {src: base + 'app.js'}, getElementById: el,
+      document: {body: {classList}, currentScript: {src: base + 'app.js',
+        dataset: prefix === imagePrefix ? {} : {imageBase}}, getElementById: el,
         querySelectorAll: () => [], querySelector: () => null, addEventListener() {}},
       window: {scrollTo() {}, addEventListener() {}, mangaAnalytics: {
         pageView() { pageViews.push({hash: location.hash, title: context.document.title}); },
@@ -77,7 +82,7 @@ for (const prefix of ['/', '/suiko_manga/', '/renamed-project/']) {
     assert.equal(el('toc-list').innerHTML, '', 'Do not build a 120-chapter list on startup');
     assert.equal(requests.length, 1, 'Home fetches only the catalog');
     async function imageLoads(src) {
-      assert.ok(src.startsWith(base + 'assets/'), src);
+      assert.ok(src.startsWith(imageBase + 'assets/'), src);
       const response = await fetch(src);
       assert.equal(response.status, 200, src);
       const bytes = Buffer.from(await response.arrayBuffer());
@@ -180,6 +185,18 @@ test('staging preserves all assets and data; 404 returns home even from nested p
     assert.ok(!fs.existsSync(path.join(root, '_site/README.md')));
     assert.ok(fs.existsSync(path.join(root, '_site/.nojekyll')));
   }
+});
+
+test('Pages can stage the reader and catalog without duplicating the externally hosted images', () => {
+  const imageOrigin = 'https://images.example.test';
+  execFileSync('python3', ['scripts/prepare-pages.py', '--base-path', '/suiko_manga',
+    '--image-origin', imageOrigin], {cwd: root});
+  const staged = path.join(root, '_site');
+  const index = fs.readFileSync(path.join(staged, 'index.html'), 'utf8');
+  assert.ok(index.includes(`<script src="./app.js" data-image-base="${imageOrigin}/" defer>`));
+  assert.ok(fs.readFileSync(path.join(staged, 'data/catalog.json')).equals(
+    fs.readFileSync(path.join(publicDir, 'data/catalog.json'))));
+  assert.ok(!fs.existsSync(path.join(staged, 'assets')));
 });
 
 function analyticsFixture(hostname = 'kekoyana.github.io', pathname = '/suiko_manga/', gtag) {
