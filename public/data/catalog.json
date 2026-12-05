@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "title": "水滸伝 漫画書庫",
-  "completedThrough": 60,
-  "totalPages": 2435,
+  "completedThrough": 61,
+  "totalPages": 2483,
   "milestone": 20,
   "chapters": [
     {
@@ -487,10 +487,11 @@
     },
     {
       "number": 61,
-      "title": "第61回",
-      "status": "coming",
-      "pageCount": 0,
-      "cover": null
+      "title": "呉用、玉麒麟を計略に陥れる／張順、夜の金沙渡で騒ぐ",
+      "status": "complete",
+      "pageCount": 48,
+      "cover": "/assets/ch061/cover-c086b1b8fa3e1e7c.webp",
+      "manifest": "/data/ch061-ddea539f8de3.json"
     },
     {
       "number": 62,
