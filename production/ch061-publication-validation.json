@@ -1,0 +1,301 @@
+{
+  "chapter": 61,
+  "completedThrough": 61,
+  "totalPages": 2483,
+  "checkedAt": "2026-12-05T13:20:43.966934+00:00",
+  "contentCommit": "dbda5ced9f0db8b1524bc7b467c15d4ef60445f6",
+  "pagesCommit": "6f4c09c27e33beb36a8442fc99fd87d1cb347bf2",
+  "actions": {
+    "initialGitHubPages": 47522945630,
+    "cloudflare": 47522945495,
+    "githubPages": 47524016040,
+    "cloudflareAfterReaderChange": 47524016134
+  },
+  "pages": {
+    "baseUrl": "https://kekoyana.github.io/suiko_manga/",
+    "imageOrigin": "https://suiko-manga.kekoyana.workers.dev/",
+    "files": [
+      {
+        "path": "data/catalog.json",
+        "bytes": 24263,
+        "sha256": "89bc56bb2982c9d3fe45f9477edceb502bf31ad98361ce79f6cca5d3052a0935"
+      },
+      {
+        "path": "data/ch061-ddea539f8de3.json",
+        "bytes": 6093,
+        "sha256": "ddea539f8de3c15ba31cdf3776fc2f46994da1066da94e621ae2cf1b0ea547a3"
+      },
+      {
+        "path": "app.js",
+        "bytes": 19124,
+        "sha256": "713994512a361c664ac69b3b53c25350181971c8b9ccf1d8b2ccc5eb4a19c41b"
+      }
+    ]
+  },
+  "cloudflare": {
+    "baseUrl": "https://suiko-manga.kekoyana.workers.dev/",
+    "filesMatched": 51,
+    "files": [
+      {
+        "path": "public/assets/ch061/complete/p001.webp",
+        "sha256": "c7c7932a6349c2aaefe47153dd977da3ad4c12515507f506045bd4c549896d5b",
+        "bytes": 2486788
+      },
+      {
+        "path": "public/assets/ch061/complete/p002.webp",
+        "sha256": "66dd9e3ef3039d67f3d96da918b0f420eacf1a27d1a307a1f7793fb890e60898",
+        "bytes": 2177542
+      },
+      {
+        "path": "public/assets/ch061/complete/p003.webp",
+        "sha256": "5a4e3137a6a50f0fa4a078c8f8f1caf21e7c99e5b6ad8005162f02163d1fbb4c",
+        "bytes": 2386096
+      },
+      {
+        "path": "public/assets/ch061/complete/p004.webp",
+        "sha256": "58c0d1a112ea0dbac9ce3f156fcb7fd1fb573b4fbff4566a42b1f18f1d10ca26",
+        "bytes": 2613914
+      },
+      {
+        "path": "public/assets/ch061/complete/p005.webp",
+        "sha256": "74d5ea66340e97a8ae61c6eea7749c03aac43110f22544358d886dc3b3254e79",
+        "bytes": 2397296
+      },
+      {
+        "path": "public/assets/ch061/complete/p006.webp",
+        "sha256": "0fd088c4a1606ecec07f38e7726e9744c798bc6ad790455cfb9e50f0958fe6d0",
+        "bytes": 2642584
+      },
+      {
+        "path": "public/assets/ch061/complete/p007.webp",
+        "sha256": "adae2cf706c6e2e905f1a41473c1c2d88f6e6df9c454ef1979351c20079ee17b",
+        "bytes": 2835996
+      },
+      {
+        "path": "public/assets/ch061/complete/p008.webp",
+        "sha256": "fd052d5b75d81433ad900e80df7754d3033ab4143d41d9a3f78ecc52e23e7ffe",
+        "bytes": 3036032
+      },
+      {
+        "path": "public/assets/ch061/complete/p009.webp",
+        "sha256": "52a1c296992eb19e69625a288f24840b9e23b9fe4bf71a059e3b908e026417a3",
+        "bytes": 2634930
+      },
+      {
+        "path": "public/assets/ch061/complete/p010.webp",
+        "sha256": "ccf7cf7ecae15e8b0ddebf70eb2ecc480c503fce8208ec34238be9e5d9265fdb",
+        "bytes": 2592780
+      },
+      {
+        "path": "public/assets/ch061/complete/p011.webp",
+        "sha256": "a429ab2db7b012365b5c8de78376805ffa1e618a32c0de522b44e0aec41e80dc",
+        "bytes": 2605364
+      },
+      {
+        "path": "public/assets/ch061/complete/p012.webp",
+        "sha256": "6217cfcb0ad0a02ade82feaed0fe3d0dea1e652689b14ce4bd1aad38c3556a13",
+        "bytes": 2591794
+      },
+      {
+        "path": "public/assets/ch061/complete/p013.webp",
+        "sha256": "09c9f31e834154c4ec5a8dabbb7c5c12d75241fa7af6e093120f50fbb390b4b0",
+        "bytes": 2459194
+      },
+      {
+        "path": "public/assets/ch061/complete/p014.webp",
+        "sha256": "1d22025723e16412cd8f6ba6fe41d3268467cfb565050b7689a3521a77ecea56",
+        "bytes": 2548264
+      },
+      {
+        "path": "public/assets/ch061/complete/p015.webp",
+        "sha256": "a99afea02e0c3f47b3e0e3629c001a97c69cf54428348ecb9d62a3f580bc3d6e",
+        "bytes": 2453008
+      },
+      {
+        "path": "public/assets/ch061/complete/p016.webp",
+        "sha256": "a822cfe95792bd319c23d242608718afd27c538b29cfc30f77bc6ccc87c4f924",
+        "bytes": 2690062
+      },
+      {
+        "path": "public/assets/ch061/complete/p017.webp",
+        "sha256": "465307ae02a2220454bb0b5210e200d9ff4cccdb4af9fb9e5494c0ecb266a3d6",
+        "bytes": 2669358
+      },
+      {
+        "path": "public/assets/ch061/complete/p018.webp",
+        "sha256": "74c9a235449d58505b05d65f7c6560fe4e183fe1e2fbd9a2a78021effe24188d",
+        "bytes": 2596712
+      },
+      {
+        "path": "public/assets/ch061/complete/p019.webp",
+        "sha256": "bf902e5e36d92ca637633de65e0bad587ce32a76fac400feb525aac1edb61939",
+        "bytes": 2424036
+      },
+      {
+        "path": "public/assets/ch061/complete/p020.webp",
+        "sha256": "968904b1aa105424d48b681515087a37d9e82313fab871ed046620a858f23d5e",
+        "bytes": 2357930
+      },
+      {
+        "path": "public/assets/ch061/complete/p021.webp",
+        "sha256": "0fc3f470563e456549aa89746a4946a023ebf540e26fadb1c2ac2b8545d4238d",
+        "bytes": 2302188
+      },
+      {
+        "path": "public/assets/ch061/complete/p022.webp",
+        "sha256": "21cb9430cea9c723b7d6e28c435cc001e3038f4b57215a7e87e1d2c5d0f5fe3d",
+        "bytes": 2367008
+      },
+      {
+        "path": "public/assets/ch061/complete/p023.webp",
+        "sha256": "3f8d3c0843caf62138884bb435f8a717b187d1cc5acc6bbf88d2fe4b22c47153",
+        "bytes": 2525086
+      },
+      {
+        "path": "public/assets/ch061/complete/p024.webp",
+        "sha256": "7ca2a62d00c272c88ad9c4866ebaead38e3a386e3dd0e34430be9c6b93ed38cc",
+        "bytes": 2309886
+      },
+      {
+        "path": "public/assets/ch061/complete/p025.webp",
+        "sha256": "c07b73307a610d23d916e72b3457d33aa6f56e718790ccfb2fd7263c8c4a47a8",
+        "bytes": 2560526
+      },
+      {
+        "path": "public/assets/ch061/complete/p026.webp",
+        "sha256": "7289f5e72bc24a9660af74ffd1def11f640745b7088c5382bb659e1764303e55",
+        "bytes": 2453284
+      },
+      {
+        "path": "public/assets/ch061/complete/p027.webp",
+        "sha256": "2594303a34e60b8dbd34b1d7ecf86220e34895fe8f1e2e9502fe588079275bb3",
+        "bytes": 2651030
+      },
+      {
+        "path": "public/assets/ch061/complete/p028.webp",
+        "sha256": "cc5f4229089cd79d049e71d0ba0144ddab1084c55261b7fd75abf8e1d37224de",
+        "bytes": 2791088
+      },
+      {
+        "path": "public/assets/ch061/complete/p029.webp",
+        "sha256": "641bff53cc08912302265f300f26d5334017651a7f48a8c2e8b612b01886e927",
+        "bytes": 2701978
+      },
+      {
+        "path": "public/assets/ch061/complete/p030.webp",
+        "sha256": "b0d60496fe248c8315da28c538f3d00d415ab0e3c729df8545dec8888aba9cb2",
+        "bytes": 2813534
+      },
+      {
+        "path": "public/assets/ch061/complete/p031.webp",
+        "sha256": "e066256f3b1efc19fdfc0a729db8b3c291dd43d4a2c18286e728f8ba33621dfa",
+        "bytes": 2698298
+      },
+      {
+        "path": "public/assets/ch061/complete/p032.webp",
+        "sha256": "dbb73a661312b895d18759715437be6764698cacbe8d0c64afd0eca5b968888f",
+        "bytes": 2550502
+      },
+      {
+        "path": "public/assets/ch061/complete/p033.webp",
+        "sha256": "179ab96de092fc3c5e4f7ab68938f1c934ddbc3040a257a7a1ad3f73c94cc4fb",
+        "bytes": 2716588
+      },
+      {
+        "path": "public/assets/ch061/complete/p034.webp",
+        "sha256": "541b9702b525313f4fc3955f30c5231258ce4f2d0b6572eb62c0e3fec7926e43",
+        "bytes": 2954848
+      },
+      {
+        "path": "public/assets/ch061/complete/p035.webp",
+        "sha256": "5accf432eb9e440223827050539e7bc17a1fe109efde01118a7c7971b960a36e",
+        "bytes": 2786376
+      },
+      {
+        "path": "public/assets/ch061/complete/p036.webp",
+        "sha256": "91777abc4a60fce003f91cad7610ada7a25a8c18009492ed1244cf3e71069f57",
+        "bytes": 2811742
+      },
+      {
+        "path": "public/assets/ch061/complete/p037.webp",
+        "sha256": "e738d8b9269d80b1b56d334c06037eb2aee38f83dccb460189ddbc5c3046fb0f",
+        "bytes": 2586296
+      },
+      {
+        "path": "public/assets/ch061/complete/p038.webp",
+        "sha256": "49289fbad3cf39a03c102215c7a14923080c31099e763f448dd621a47be5e655",
+        "bytes": 2683714
+      },
+      {
+        "path": "public/assets/ch061/complete/p039.webp",
+        "sha256": "d238a99320e900ec2dacc4b7f7bf7201a89bef4bd97c712edb4912e9b5791128",
+        "bytes": 2896864
+      },
+      {
+        "path": "public/assets/ch061/complete/p040.webp",
+        "sha256": "906cec557216097b5f4d547ebd092d4d18313cba0d54840e8acc7274f26220ee",
+        "bytes": 2776124
+      },
+      {
+        "path": "public/assets/ch061/complete/p041.webp",
+        "sha256": "81b8fa9f45c527d5afa3c8a1ffb70feadf635ebb363191899562a1a926824856",
+        "bytes": 2634458
+      },
+      {
+        "path": "public/assets/ch061/complete/p042.webp",
+        "sha256": "95b1887f0fe0ef8a511cd58a968e525701eed122f22ae87fef3d99236a14ce44",
+        "bytes": 2335858
+      },
+      {
+        "path": "public/assets/ch061/complete/p043.webp",
+        "sha256": "2aa48bb9b3fef8a68bf434213835ed2929e4f4d5a60ba6a930c53d3cbe90d4da",
+        "bytes": 2101256
+      },
+      {
+        "path": "public/assets/ch061/complete/p044.webp",
+        "sha256": "c5758a98aa380323e50846e5e2615a87b686d24d8c653acdcee81eeffb3bb291",
+        "bytes": 2247638
+      },
+      {
+        "path": "public/assets/ch061/complete/p045.webp",
+        "sha256": "902d1324822982c5d9804ccfd568c8c4f7a22cdd4029889e8e80a6ff553c1171",
+        "bytes": 2606310
+      },
+      {
+        "path": "public/assets/ch061/complete/p046.webp",
+        "sha256": "a3cb40c92222224c05ba19a30f569cc8c889b9f855c9bd248807e95466a7f3be",
+        "bytes": 2359566
+      },
+      {
+        "path": "public/assets/ch061/complete/p047.webp",
+        "sha256": "67ff4a409a83437ea373a176bdd2af5715cac95e322845559498dee7848cd393",
+        "bytes": 2441112
+      },
+      {
+        "path": "public/assets/ch061/complete/p048.webp",
+        "sha256": "728e5198fa16be314807429cab59c432284e830f876980febc9a2fea82545afa",
+        "bytes": 2471570
+      },
+      {
+        "path": "public/assets/ch061/cover-c086b1b8fa3e1e7c.webp",
+        "sha256": "c086b1b8fa3e1e7c6441956e91e3521f012a394c49207b719e9910ebace41e80",
+        "bytes": 2677238
+      },
+      {
+        "path": "public/data/ch061-ddea539f8de3.json",
+        "sha256": "ddea539f8de3c15ba31cdf3776fc2f46994da1066da94e621ae2cf1b0ea547a3",
+        "bytes": 6093
+      },
+      {
+        "path": "public/data/catalog.json",
+        "sha256": "89bc56bb2982c9d3fe45f9477edceb502bf31ad98361ce79f6cca5d3052a0935",
+        "bytes": 24263
+      }
+    ],
+    "chapter": 61,
+    "checkedAt": "2026-12-05T13:08:00.655306+00:00",
+    "commit": "dbda5ced9f0db8b1524bc7b467c15d4ef60445f6",
+    "completedThrough": 61,
+    "totalPages": 2483
+  }
+}

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "title": "水滸伝 漫画書庫",
-  "completedThrough": 61,
-  "totalPages": 2483,
+  "completedThrough": 62,
+  "totalPages": 2523,
   "milestone": 20,
   "chapters": [
     {
@@ -495,10 +495,11 @@
     },
     {
       "number": 62,
-      "title": "第62回",
-      "status": "coming",
-      "pageCount": 0,
-      "cover": null
+      "title": "放ち矢の燕青、主を救う／命知らずの石秀、法場を騒がす",
+      "status": "complete",
+      "pageCount": 40,
+      "cover": "/assets/ch062/cover-09e8ad1bc8c8ae4a.webp",
+      "manifest": "/data/ch062-1dec0d79003f.json"
     },
     {
       "number": 63,

@@ -1,7 +1,7 @@
 {
   "chapter": 61,
   "targetChapter": 70,
-  "state": "publication-pending",
+  "state": "published-verified",
   "plannedBodyPages": 48,
   "savedReviewedPages": [
     1,
@@ -106,7 +106,16 @@
   "repairPendingPages": [],
   "generatingPages": [],
   "nextPage": null,
-  "nextAction": "第61回の公開と配信ファイルを検証後、第62回の制作を継続。",
-  "updatedAt": "2026-12-05T12:54:16.149358+00:00",
-  "approvedPendingSave": []
+  "nextAction": "第62回の制作を継続。",
+  "updatedAt": "2026-12-05T13:21:48.735980+00:00",
+  "approvedPendingSave": [],
+  "cloudflare": {
+    "workflowRun": 47522945495,
+    "verifiedFiles": 51
+  },
+  "pages": {
+    "initialRun": 47522945630,
+    "run": 47524016040
+  },
+  "publishedTotalPages": 2483
 }
