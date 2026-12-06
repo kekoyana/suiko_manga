@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "title": "水滸伝 漫画書庫",
-  "completedThrough": 62,
-  "totalPages": 2523,
+  "completedThrough": 63,
+  "totalPages": 2571,
   "milestone": 20,
   "chapters": [
     {
@@ -503,10 +503,11 @@
     },
     {
       "number": 63,
-      "title": "第63回",
-      "status": "coming",
-      "pageCount": 0,
-      "cover": null
+      "title": "宋江、兵を率いて北京を攻める／関勝、梁山泊を取る策を議す",
+      "status": "complete",
+      "pageCount": 48,
+      "cover": "/assets/ch063/cover-508ed6c7c91352e9.webp",
+      "manifest": "/data/ch063-e14cdfc45188.json"
     },
     {
       "number": 64,
