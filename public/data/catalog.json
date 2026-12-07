@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "title": "水滸伝 漫画書庫",
-  "completedThrough": 63,
-  "totalPages": 2571,
+  "completedThrough": 64,
+  "totalPages": 2627,
   "milestone": 20,
   "chapters": [
     {
@@ -511,10 +511,11 @@
     },
     {
       "number": 64,
-      "title": "第64回",
-      "status": "coming",
-      "pageCount": 0,
-      "cover": null
+      "title": "呼延灼、月夜に関勝を欺く／宋江、雪の日に索超を捕らえる",
+      "status": "complete",
+      "pageCount": 56,
+      "cover": "/assets/ch064/cover-45d0fd35299908cb.webp",
+      "manifest": "/data/ch064-be92d4a1d8eb.json"
     },
     {
       "number": 65,
