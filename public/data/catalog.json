@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "title": "水滸伝 漫画書庫",
-  "completedThrough": 64,
-  "totalPages": 2627,
+  "completedThrough": 65,
+  "totalPages": 2683,
   "milestone": 20,
   "chapters": [
     {
@@ -519,10 +519,11 @@
     },
     {
       "number": 65,
-      "title": "第65回",
-      "status": "coming",
-      "pageCount": 0,
-      "cover": null
+      "title": "托塔天王、夢に姿を現す／浪裏白条、水上で仇に報いる",
+      "status": "complete",
+      "pageCount": 56,
+      "cover": "/assets/ch065/cover-cd8ad2940c933160.webp",
+      "manifest": "/data/ch065-5ba7b613e1df.json"
     },
     {
       "number": 66,
