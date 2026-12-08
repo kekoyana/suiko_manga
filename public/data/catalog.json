@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "title": "水滸伝 漫画書庫",
-  "completedThrough": 65,
-  "totalPages": 2683,
+  "completedThrough": 66,
+  "totalPages": 2740,
   "milestone": 20,
   "chapters": [
     {
@@ -527,10 +527,11 @@
     },
     {
       "number": 66,
-      "title": "第66回",
-      "status": "coming",
-      "pageCount": 0,
-      "cover": null
+      "title": "時遷、翠雲楼に火を放つ／呉用、知略で大名府を取る",
+      "status": "complete",
+      "pageCount": 57,
+      "cover": "/assets/ch066/cover-8bfd605bde247767.webp",
+      "manifest": "/data/ch066-585c567d7bf0.json"
     },
     {
       "number": 67,
