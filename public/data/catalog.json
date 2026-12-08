@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "title": "水滸伝 漫画書庫",
-  "completedThrough": 66,
-  "totalPages": 2740,
+  "completedThrough": 67,
+  "totalPages": 2802,
   "milestone": 20,
   "chapters": [
     {
@@ -535,10 +535,11 @@
     },
     {
       "number": 67,
-      "title": "第67回",
-      "status": "coming",
-      "pageCount": 0,
-      "cover": null
+      "title": "宋江、馬歩三軍を賞す／関勝、水火の二将を降す",
+      "status": "complete",
+      "pageCount": 62,
+      "cover": "/assets/ch067/cover-129d49d8cf1154ae.webp",
+      "manifest": "/data/ch067-9146313d9e25.json"
     },
     {
       "number": 68,
